@@ -10,7 +10,7 @@ class Solution {
         return Math.min(res1,res2);
     }
     public int fun(int[] cost , int i , int n , int[] dp){
-        if(i==n || i==n+1){
+        if(i>=n){
             return 0;
         }
         if(dp[i]!=-1){
