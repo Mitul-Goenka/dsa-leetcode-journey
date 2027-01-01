@@ -2,9 +2,9 @@ class Solution {
     public int minCostClimbingStairs(int[] cost) {
         int n = cost.length;
         int[] dp = new int[n];
-        for(int i=0;i<n;i++){
+    
             Arrays.fill(dp , -1);
-        }
+        
         int res1 = fun(cost , 0 , n , dp);
         int res2 = fun(cost , 1 , n , dp);
         return Math.min(res1,res2);
